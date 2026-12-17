@@ -10,7 +10,7 @@ Egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia, con pas
 | [Librería API](https://github.com/Rodx99/libreria-api) | API de inventario y ventas con JWT, roles y pruebas de integración | C#, ASP.NET Core, PostgreSQL, Docker, Swagger |
 | [TaskFlow](https://github.com/Rodx99/taskflow) | Gestor de tareas full stack | React, TypeScript, ASP.NET Core, SQLite, Swagger |
 
-También hice sitios web: [inFluido](https://influido.rocazit.com/) en mi pasantía en Rocazit, [NutFiMed](https://rodx99.github.io/Nutfimed/) y un [catálogo para una librería](https://rodx99.github.io/Libreria/).
+También diseñé páginas web en mi pasantía en Rocazit: [inFluido](https://influido.rocazit.com/) y [Dr. Clic](https://drclic.rocazit.com/) ([cómo las diseñé](https://rodx99.github.io/Rodx/diseno.html)). En la universidad hice el frontend de [NutFiMed](https://rodx99.github.io/Nutfimed/) y de un [catálogo para una librería](https://rodx99.github.io/Libreria/), en equipo y a partir de plantillas.
 
 ### Experiencia
 
