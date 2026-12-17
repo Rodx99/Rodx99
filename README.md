@@ -8,9 +8,11 @@ Egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia. Vengo d
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [NetPlanner](https://github.com/Rodx99/netplanner) | Resuelve ejercicios de VLSM, explica la cuenta y genera la configuración Cisco para Packet Tracer | TypeScript, React, Python, FastAPI |
-| [Librería API](https://github.com/Rodx99/libreria-api) | API de inventario y ventas con JWT, roles y pruebas de integración | C#, ASP.NET Core, PostgreSQL, Docker |
-| [TaskFlow](https://github.com/Rodx99/taskflow) | Gestor de tareas full stack | React, TypeScript, ASP.NET Core |
+| [NetPlanner](https://github.com/Rodx99/netplanner) | Planes VLSM y configuraciones Cisco IOS (VLAN, DHCP, OSPF, ACL) listas para Packet Tracer | Python, FastAPI, React, TypeScript, Swagger |
+| [Librería API](https://github.com/Rodx99/libreria-api) | API de inventario y ventas con JWT, roles y pruebas de integración | C#, ASP.NET Core, PostgreSQL, Docker, Swagger |
+| [TaskFlow](https://github.com/Rodx99/taskflow) | Gestor de tareas full stack | React, TypeScript, ASP.NET Core, SQLite, Swagger |
+
+También hice sitios web: [inFluido](https://influido.rocazit.com/) en mi pasantía en Rocazit, [NutFiMed](https://rodx99.github.io/Nutfimed/) y un [catálogo para una librería](https://rodx99.github.io/Libreria/).
 
 ### Experiencia
 
