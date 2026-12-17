@@ -1,6 +1,6 @@
-Egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia. Vengo del desarrollo full stack y me estoy orientando a **redes y seguridad de la información**: cursé las materias de redes con el currículo Cisco CCNA y en mis proyectos aplico autenticación con JWT, control de acceso por roles y validación de entradas.
+Egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia, con pasantías en desarrollo (Odoo, React y .NET) y base en redes con el currículo Cisco CCNA. Me estoy especializando en **ciberseguridad**, con foco en monitoreo de eventos (SOC) y respuesta a incidentes; en mis proyectos ya aplico autenticación con JWT, control de acceso por roles y validación de entradas.
 
-**In English:** Systems Engineering graduate from Bolivia moving from full-stack development toward networking and information security.
+**In English:** Systems Engineering graduate from Bolivia with development internships (Odoo, React, .NET) and a Cisco networking background, now specializing in cybersecurity.
 
 ### Proyectos
 
