@@ -1,8 +1,6 @@
-## Hola, soy Rodrigo 👋
-
 Egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia. Vengo del desarrollo full stack y me estoy orientando a **redes y seguridad de la información**: cursé las materias de redes con el currículo Cisco CCNA y en mis proyectos aplico autenticación con JWT, control de acceso por roles y validación de entradas.
 
-**Hi, I'm Rodrigo:** a Systems Engineering graduate from Bolivia moving from full-stack development toward networking and information security.
+**In English:** Systems Engineering graduate from Bolivia moving from full-stack development toward networking and information security.
 
 ### Proyectos
 
